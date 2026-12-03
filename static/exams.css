@@ -1,0 +1,78 @@
+/* Session control keeps schedule, invitations and grade release on separate surfaces. */
+.exam-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin:8px 0 24px;border-bottom:1px solid #c8c9d5;padding:0 0 20px}
+.exam-heading h1{margin:0;color:#232445;font-size:clamp(32px,4.1vw,55px);line-height:1.08;letter-spacing:-.055em}
+.exam-heading p{margin:10px 0 0;color:#54576a;font-size:14px;line-height:1.65}
+.exam-grid{display:grid;grid-template-columns:minmax(205px,.29fr) minmax(0,1fr);gap:22px;align-items:start}
+.exam-document,.exam-archive,.exam-empty{min-width:0;background:#fffdf9;border:1px solid #d8d5d0;border-radius:8px}
+.exam-archive{background:#f5f0e9;overflow:hidden}
+.exam-archive-heading{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:14px 12px}
+.exam-archive-heading .button{min-height:36px;padding:5px 8px;font-size:12px;white-space:nowrap}
+.exam-meta{color:#695e80;display:block;font-weight:750;font-size:12px;letter-spacing:.02em;margin:0 0 7px;line-height:1.4}
+.exam-archive .exam-meta{color:#6c4b2b;margin:0}
+.exam-archive>p{padding:0 13px 14px;margin:0;font-size:12px}
+.exam-archive ol,.exam-seats{margin:0;padding:0;list-style:none}
+.exam-archive li{border-top:1px solid #dcd4c9}
+.exam-archive li button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:7px;border:0;border-left:3px solid transparent;border-radius:0;background:transparent;text-align:left;padding:11px 9px;color:#302942;transition:background-color .18s ease,border-color .18s ease}
+.exam-archive li button:hover,.exam-archive li button[aria-pressed="true"]{background:#eee6f1;border-left-color:#795caf}
+.exam-archive li button strong,.exam-archive li button small{display:block;overflow-wrap:anywhere}
+.exam-archive li button small{font-size:11px;color:#635e6d;margin-top:5px}
+.exam-photo{margin:0;position:relative}
+.exam-photo img{display:block;width:100%;height:clamp(135px,18vw,240px);object-fit:cover;object-position:55% 42%}
+.exam-photo figcaption{font-size:11px;color:#504336;padding:7px 12px}
+.exam-document,.exam-empty{padding:clamp(15px,2.2vw,30px)}
+.exam-section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid #e0dce8}
+.exam-section-head h2,.exam-empty h2{margin:0;color:#302445;font-size:clamp(24px,2.6vw,36px);line-height:1.23;overflow-wrap:anywhere}
+.exam-section-head>p{margin:0;color:#565467;font-size:12px}
+.exam-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 20px;margin-bottom:18px}
+.exam-form-grid .field{margin:0}
+.exam-form-grid .field :is(input,select,textarea){min-width:0;max-width:100%;width:100%}
+.exam-full{grid-column:1/-1}
+.exam-form-grid small{font-size:12px;color:#595365;font-weight:500}
+.exam-rule{border-left:2px solid #b198cc;color:#574363;background:#f5effb;margin:0;padding:7px 11px;align-self:end;font-size:12px}
+.exam-rule span{display:block;margin-top:3px}
+.exam-status{display:inline-flex;align-items:center;gap:5px;border:1px solid #ded9e9;border-radius:5px;padding:3px 7px;width:max-content;max-width:100%;font-size:11px;line-height:1.45;white-space:nowrap;color:#52406a;background:#f2edf8}
+.exam-status:is(.scheduled,.waiting){color:#754707;background:#fff1d8;border-color:#e2c68f}
+.exam-status:is(.open,.running){color:#4b2b7a;background:#eee7fa;border-color:#d5c3eb}
+.exam-status:is(.ready,.submitted){color:#234b91;background:#ecf1fc;border-color:#c6d5ef}
+.exam-status:is(.closed,.expired){color:#672d48;background:#faedf3;border-color:#e8c8d6}
+.exam-status.absent{color:#525869;background:#edf0f4;border-color:#d1d7e1}
+.exam-status.released{color:#174c72;background:#e8eff9;border-color:#bed1ea}
+.exam-status.pending{color:#863e25;background:#faebe1;border-color:#ebc4b2}
+.exam-timeline{display:grid;grid-template-columns:1.2fr .95fr 1.2fr;border:1px solid #dbd1eb;border-radius:6px;position:relative;background:#f7f2fb;gap:12px;padding:12px 15px}
+.exam-timeline:before{content:"";position:absolute;top:19px;left:20px;right:22px;border-top:1px dashed #b19dd2}
+.exam-timeline div{position:relative;min-width:0;color:#463869}
+.exam-timeline span{display:inline-block;background:#f7f2fb;padding-right:5px;font-size:11px;font-weight:750}
+.exam-timeline span:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#7352a3;margin-right:5px}
+.exam-timeline :is(time,strong){display:block;margin-top:6px;color:#2d2451;font-size:clamp(12px,1.45vw,18px);font-weight:750;font-variant-numeric:tabular-nums}
+.exam-tally{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:14px 0;margin:0;gap:6px;border-bottom:1px solid #dcd9e2}
+.exam-tally div{padding:2px 5px 0 9px;border-left:2px solid #d9cbea;min-width:0}
+.exam-tally div:nth-child(5){border-color:#d48668}
+.exam-tally div:nth-child(4){border-color:#a8afbd}
+.exam-tally div:nth-child(6){border-color:#91add9}
+.exam-tally dt{color:#555166;font-size:11px}
+.exam-tally dd{margin:3px 0 0;color:#292242;font:bold 23px/1.1 ui-monospace,monospace}
+.exam-toolbar,.exam-release{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px}
+.exam-toolbar h3{margin:0;font-size:17px;color:#28243e}
+.exam-toolbar p,.exam-release p{margin:3px 0 0;font-size:12px}
+.exam-toolbar-actions,.exam-seat-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:5px}
+.exam-toolbar-actions .button,.exam-seat-actions .button{min-height:34px;padding:5px 7px;font-size:11px}
+.exam-invite-note{background:#f8efe0;color:#6d491c;border-left:2px solid #c79557;padding:8px 10px;font-size:12px;margin:12px 0 4px}
+.exam-seats{margin:10px 0 0;border-top:1px solid #d9d3e1}
+.exam-seat{display:grid;grid-template-columns:20px minmax(90px,1fr) minmax(74px,.7fr) minmax(71px,.62fr) minmax(61px,auto);gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid #e5e0e7}
+.exam-select-seat{display:grid;place-content:center}
+.exam-select-seat input{accent-color:#664c9c;width:16px;height:16px}
+.exam-seat-name :is(strong,span),.exam-seat-score :is(strong,small){display:block;overflow-wrap:anywhere}
+.exam-seat-name strong,.exam-seat-score strong{font-size:13px;color:#342748;font-weight:760}
+.exam-seat-name span,.exam-seat-score small{margin-top:3px;color:#595468;font-size:11px}
+.exam-seat-status{display:flex;flex-wrap:wrap;gap:4px;align-items:start}
+.exam-seat-actions .button{background:#fffdfb;color:#365b9c;border-color:#cfdbed}
+.exam-release{padding:13px 11px;background:#f3eef9;border-left:2px solid #9879c0;border-radius:3px;color:#493664}
+.exam-release .button{white-space:nowrap}
+.exam-document,.exam-empty{animation:exam-arrive .24s ease both}
+@keyframes exam-arrive{from{opacity:.65;transform:translateY(3px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.exam-document,.exam-empty{animation:none}.exam-archive li button{transition:none}}
+@media(max-width:1060px){.exam-grid{grid-template-columns:minmax(162px,.24fr) minmax(0,1fr);gap:12px}.exam-archive-heading{padding:10px 8px}.exam-toolbar .button{min-height:38px}}
+@media(max-width:850px){.exam-grid{grid-template-columns:minmax(0,1fr)}.exam-document,.exam-empty{grid-row:1}.exam-photo{display:none}.exam-archive ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr))}.exam-seat-actions .button{min-height:40px}}
+@media(max-width:550px){.exam-heading{align-items:flex-start;flex-direction:column;margin-bottom:12px;padding-bottom:12px;gap:10px}.exam-heading .button{min-height:38px}.exam-section-head{align-items:flex-start;flex-wrap:wrap;gap:7px;margin-bottom:12px}.exam-form-grid{grid-template-columns:minmax(0,1fr);gap:12px}.exam-form-grid .field :is(input,select,textarea){font-size:16px}.exam-timeline{padding:10px 8px;gap:4px}.exam-timeline:before{top:18px;left:10px;right:10px}.exam-tally{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:10px}.exam-toolbar,.exam-release{align-items:flex-start;flex-direction:column;gap:8px}.exam-toolbar-actions,.exam-seat-actions{justify-content:flex-start}.exam-seat{grid-template-columns:20px minmax(64px,1fr) minmax(53px,.65fr) minmax(60px,.65fr);gap:5px}.exam-seat-actions{grid-column:2/-1}.exam-release .button{width:100%}.exam-status{font-size:10px;padding:3px 4px}}
+.exam-release-actions{display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-end}
+@media(max-width:550px){.exam-release-actions{width:100%}}

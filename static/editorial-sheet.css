@@ -1,0 +1,107 @@
+.syllabus-index {
+  --index-line:#d8d4c9;
+  max-width:1000px;
+  background:#fffdf8;
+  border:1px solid var(--index-line);
+  padding:clamp(18px,3.8vw,50px);
+  color:#273b56;
+}
+.syllabus-index .school-heading {display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding:4px 0 20px;border-bottom:3px double #778599;}
+.syllabus-index .school-heading p {margin:0;order:2;font-size:.9rem;}
+.syllabus-index .school-heading h1 {font-size:clamp(1.65rem,3vw,2.6rem);}
+.syllabus-index .school-grades {display:block;max-width:none;padding:6px 0 0;}
+.syllabus-index .school-grades a {display:flex;align-items:baseline;gap:20px;background:transparent;border:0;border-bottom:1px solid var(--index-line);border-radius:0;padding:17px 6px;}
+.syllabus-index .school-grades a::before {content:none;}
+.syllabus-index .school-grades a:hover,.syllabus-index .school-subjects a:hover {background:var(--band-tint);box-shadow:none;}
+.syllabus-index .school-grades small {margin-left:auto;}
+.syllabus-index .school-grades a>span {position:static;}
+.syllabus-index .school-subjects {grid-template-columns:minmax(112px,.37fr) minmax(0,1.63fr);padding:14px 0;}
+.syllabus-index .school-subjects>div {display:flex;flex-wrap:wrap;gap:4px 16px;}
+.syllabus-index .school-subjects a {min-width:100px;max-width:100%;padding:8px 4px;border:0;border-radius:0;background:transparent;}
+.setting-mast .school-heading {display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding:4px 0 18px;}
+.setting-mast .school-heading h1 {font-size:clamp(1.8rem,3vw,2.55rem);}
+.setting-mast .school-heading p {order:2;margin:0;}
+.setting-mast + .school-compose {grid-template-columns:minmax(210px,.75fr) minmax(0,1.75fr);gap:clamp(18px,3.8vw,48px);}
+.layout-proof {position:relative;border:1px solid #c9c1b4;background:#fffefb;padding:22px clamp(18px,3vw,40px) 16px clamp(26px,3.6vw,48px);box-shadow:0 6px 18px #3d342310;}
+.layout-proof::before {content:"";position:absolute;inset:12px auto 12px 12px;border-left:1px dashed #c6bcb0;}
+.proof-imprint {display:flex;align-items:center;justify-content:space-between;border-bottom:3px double #637184;padding-bottom:7px;color:#536077;font-size:12px;letter-spacing:.06em;}
+.layout-proof header h2 {font:700 clamp(1.22rem,2.1vw,1.85rem)/1.4 "Songti SC","STSong",serif;color:#28394c;text-align:center;margin:20px 0 7px;}
+.layout-proof header p {text-align:center;font-size:13px;color:#505c6a;margin:0 0 18px;line-height:1.6;}
+.layout-proof li .bp-num {font-family:"Songti SC",serif;}
+.layout-proof .first-proof {border-top:1px solid #9fabb8;margin-top:4px;}
+.first-proof>summary {cursor:pointer;width:fit-content;max-width:100%;color:#354f77;padding:12px 0;font-size:14px;font-weight:650;}
+.first-proof-body {padding:0 0 10px;line-height:1.65;}
+.first-proof-body .proof-instruction {color:#4f5d71;margin:2px 0 12px;font-size:13px;}
+.layout-proof .first-proof-body ol {margin-top:8px;}
+.layout-proof .first-proof-body li {display:block;border:0;padding:3px 0;}
+.layout-proof .first-proof-body .exam-options li {display:flex;align-items:baseline;gap:4px;}
+@media(max-width:780px){
+  .setting-mast + .school-compose {grid-template-columns:1fr;gap:14px;}
+  .setting-mast + .school-compose .school-modes,.setting-mast + .school-compose .school-topics {margin-bottom:12px;}
+  .syllabus-index .school-subjects {grid-template-columns:1fr;gap:4px;}
+  .syllabus-index .school-subjects h2 {margin:3px 0 0;}
+}
+#view-compose #plan-form {background:#fffefa;border:1px solid #cfc6b7;border-radius:2px;max-width:none;padding:clamp(18px,3.3vw,38px);}
+#plan-form>.heading-row {border-top:3px double #68788d;padding-top:14px;}
+#plan-form>.heading-row h2 {font:700 1.65rem/1.35 "Songti SC",serif;color:#293d55;}
+.draft-allocation {margin:18px 0;border-block:1px solid #c5cbd1;padding:10px 0 0;}
+.draft-allocation h3 {margin:0 0 5px;font-size:.92rem;color:#46566a;}
+#draft-allocation {display:flex;flex-wrap:wrap;}
+#draft-allocation button {display:flex;align-items:center;justify-content:space-between;gap:14px;flex:1 1 130px;min-height:42px;border:0;border-radius:0;background:transparent;padding:6px 9px;color:#2e4768;cursor:pointer;font:inherit;text-align:left;}
+#draft-allocation button:hover,#draft-allocation button:focus-visible {background:#eef2f9;}
+#draft-allocation button span {font-variant-numeric:tabular-nums;color:#645445;font-size:.86rem;}
+.revision-tray {max-width:835px;margin:0 auto 14px;border-block:1px solid #c5beaf;background:#fffdf6;color:#2c3e56;}
+.revision-tray>summary {padding:12px 18px;cursor:pointer;color:#374d71;font-weight:650;}
+.revision-body {padding:0 clamp(12px,3vw,27px) 15px;}
+.revision-history,.revision-save {display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap;}
+.revision-history {border-bottom:1px solid #d9d3c7;padding-block:8px 12px;font-size:.9rem;}
+.revision-history a,.revision-error a {color:#334f87;text-underline-offset:3px;}
+.revision-receipt {font-size:.92rem;color:#574464;overflow-wrap:anywhere;}
+.revision-form {display:grid;gap:13px;padding-top:12px;}
+.revision-form label {display:grid;gap:4px;font-weight:600;color:#30435d;}
+.revision-form :is(textarea,select,input:not([type=checkbox])) {box-sizing:border-box;width:100%;padding:8px 10px;border:1px solid #bbb7aa;border-radius:3px;background:#fff;color:#23354d;font:inherit;font-weight:400;}
+.revision-form textarea {resize:vertical;min-height:42px;}
+.revision-form .revision-confirm {display:flex;align-items:baseline;gap:8px;font-weight:500;}
+.revision-fields {display:grid;gap:12px;}
+.revision-options:not(:empty) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.revision-options:empty {display:none;}
+.revision-source {font-size:.95rem;border-bottom:1px solid #d8d1c6;padding-bottom:7px;}
+.revision-source summary {cursor:pointer;color:#435a76;padding:6px 0;}
+.revision-source .exam-data {overflow-x:auto;}
+.revision-status,.revision-save span {font-size:.88rem;color:#565c65;}
+.revision-error {color:#914132;margin:0;}
+@media(max-width:600px){.revision-options:not(:empty){grid-template-columns:1fr;}}
+@media print {.revision-tray {display:none!important;}}
+.stale-revision summary {padding:8px 0;cursor:pointer;color:#754833;}
+.stale-revision textarea {display:block;box-sizing:border-box;width:100%;padding:10px;color:#2c3e56;font:inherit;border:1px solid #c5beaf;}
+.stale-revision a {display:inline-block;padding:10px 0;color:#334f87;}
+
+.issue-tray,.issue-entry {max-width:835px;margin:0 auto 12px;color:#2c3e56}
+.issue-entry a,.issue-receipt a,.issue-backref,.issue-older a {color:#2d5083;text-underline-offset:3px}
+.issue-entry{text-align:right}
+.issue-tray{border-block:1px solid #bfcbd4;background:#f7f9fb}
+.issue-tray>summary{padding:12px 18px;cursor:pointer;font-weight:650;color:#304f70}
+.issue-body{padding:0 clamp(12px,3vw,27px) 15px}
+.issue-caption{color:#4c5b69;margin:0 0 12px}
+.issue-registration,.issue-lookup{display:flex;gap:12px 18px;align-items:end;flex-wrap:wrap}
+.issue-registration>label,.issue-lookup label{display:grid;gap:4px;flex:1 1 170px;max-width:320px;font-weight:600}
+.issue-registration input:not([type=checkbox]),.issue-lookup input{width:100%;box-sizing:border-box;min-height:40px;border:1px solid #aab3bc;border-radius:3px;background:white;padding:7px 10px;font:inherit}
+.issue-registration .button,.issue-lookup .button{min-height:40px}
+.issue-older{display:grid;gap:4px;color:#825022}
+.issue-older label{display:flex;align-items:baseline;gap:6px}
+.issue-status,.issue-result{color:#43556a;overflow-wrap:anywhere}
+.issue-list h3{font-size:1rem}
+.issue-receipt{padding:14px 0;border-top:1px solid #bcc8d2;overflow-wrap:anywhere}
+.issue-receipt header,.issue-files{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 18px}
+.issue-receipt header h3,.issue-receipt header p{margin:0}
+.issue-receipt header p,.issue-imprint small{font-size:.9rem;color:#53616e}
+.issue-imprint{display:grid;font-variant-numeric:tabular-nums}
+.issue-imprint strong{font-family:ui-monospace,monospace;letter-spacing:.04em}
+.issue-files{justify-content:start;margin-top:12px}
+.issue-files summary,.issue-list summary{cursor:pointer}
+.issue-files summary{color:#654c71}
+.issue-files a{display:inline-block;padding:4px 0}
+.issue-student{font-weight:650}
+.issue-lookup{margin:16px 0}
+.issue-result:not(:empty){margin-bottom:20px}
+@media print {.issue-entry,.issue-tray{display:none!important}}

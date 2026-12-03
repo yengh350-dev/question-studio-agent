@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="636" viewBox="0 0 1120 636" role="img" aria-labelledby="title desc">
+<title id="title">从备课桌到课堂讲评</title><desc id="desc">分科命题和教材题库保留各自入口，教师按手头材料选择</desc>
+<rect x="0" y="0" width="1120" height="636" fill="#f8f4ed" rx="8" stroke="none"/>
+<rect x="0" y="0" width="1120" height="153" fill="#383451" rx="8" stroke="none"/>
+<rect x="0" y="147" width="1120" height="6" fill="#383451" rx="0" stroke="none"/>
+<rect x="32" y="26" width="28" height="3" fill="#f3b895" rx="0" stroke="none"/>
+<text x="71" y="33" fill="#f4cbad" font-size="17" font-weight="650" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">题研工坊 / 教学流程</text>
+<text x="32" y="91" fill="#fffaf4" font-size="44" font-weight="700" font-family="&#x27;Songti SC&#x27;,&#x27;Noto Serif CJK SC&#x27;,serif">从备课桌到课堂讲评</text>
+<text x="34" y="126" fill="#e9e8f0" font-size="19" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">分科命题和教材题库保留各自入口，教师按手头材料选择</text>
+<rect x="32" y="180" width="4" height="22" fill="#625582" rx="2" stroke="none"/>
+<text x="46" y="197" fill="#625582" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">分科命题 · 做给一个真实班级</text>
+<rect x="32" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="215" width="250" height="3" fill="#625582" rx="0" stroke="none"/>
+<text x="45" y="248" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">定位年级与学科</text>
+<text x="45" y="278" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">小学、初中、高中</text>
+<text x="45" y="302" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">按学科选择卷型</text>
+<path d="M281 267h20m-5 -5l5 5-5 5" fill="none" stroke="#625582" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="301" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="215" width="250" height="3" fill="#625582" rx="0" stroke="none"/>
+<text x="314" y="248" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">试排并生成</text>
+<text x="314" y="278" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">看题组、分值和时长</text>
+<text x="314" y="302" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">生成学生卷和教师卷</text>
+<path d="M550 267h20m-5 -5l5 5-5 5" fill="none" stroke="#625582" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="570" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="215" width="250" height="3" fill="#625582" rx="0" stroke="none"/>
+<text x="583" y="248" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">校订保留版本</text>
+<text x="583" y="278" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">修改题干、答案或评分</text>
+<text x="583" y="302" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">新版本留有来源</text>
+<path d="M819 267h20m-5 -5l5 5-5 5" fill="none" stroke="#625582" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="839" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="215" width="250" height="3" fill="#625582" rx="0" stroke="none"/>
+<text x="852" y="248" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">登记班级印发</text>
+<text x="852" y="278" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">师生 Word 逐页带 JF 号</text>
+<text x="852" y="302" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">按号回查该班原件</text>
+<rect x="32" y="356" width="4" height="22" fill="#a95a3c" rx="2" stroke="none"/>
+<text x="46" y="373" fill="#a95a3c" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">自有教材 · 建起可重复使用的题库</text>
+<rect x="32" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="391" width="250" height="3" fill="#a95a3c" rx="0" stroke="none"/>
+<text x="45" y="424" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">导入并划范围</text>
+<text x="45" y="454" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">按教材、章节与知识点</text>
+<text x="45" y="478" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">在证据台检查原句</text>
+<path d="M281 443h20m-5 -5l5 5-5 5" fill="none" stroke="#625582" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="301" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="391" width="250" height="3" fill="#a95a3c" rx="0" stroke="none"/>
+<text x="314" y="424" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">生成并审校</text>
+<text x="314" y="454" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">核对题意、答案、出处</text>
+<text x="314" y="478" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">确认题目才入库</text>
+<path d="M550 443h20m-5 -5l5 5-5 5" fill="none" stroke="#625582" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="570" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="391" width="250" height="3" fill="#a95a3c" rx="0" stroke="none"/>
+<text x="583" y="424" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">组卷并冻结</text>
+<text x="583" y="454" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">定义蓝图、预检题源</text>
+<text x="583" y="478" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">保存版本供课堂使用</text>
+<path d="M819 443h20m-5 -5l5 5-5 5" fill="none" stroke="#625582" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="839" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="391" width="250" height="3" fill="#a95a3c" rx="0" stroke="none"/>
+<text x="852" y="424" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">测评与复盘</text>
+<text x="852" y="454" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">从冻结卷发起考试</text>
+<text x="852" y="478" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">批阅、题目诊断与讲评</text>
+<rect x="32" y="528" width="1056" height="80" fill="#fffdf9" rx="5" stroke="none"/>
+<rect x="32" y="528" width="4" height="80" fill="#a95a3c" rx="2" stroke="none"/>
+<text x="47" y="560" fill="#a95a3c" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">印发之后发现错误</text>
+<text x="243" y="558" fill="#383451" font-size="17" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">以班级实际拿到的版本为基准，按题号比对校订稿。</text>
+<text x="243" y="584" fill="#383451" font-size="17" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">签发师生各自的勘误材料，线下转交后再登记。</text>
+</svg>

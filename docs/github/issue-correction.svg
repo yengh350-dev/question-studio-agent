@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="636" viewBox="0 0 1120 636" role="img" aria-labelledby="title desc">
+<title id="title">同一份卷，两班拿到不同版本</title><desc id="desc">从纸面印发号回到原卷，用校订稿检查每一班的影响</desc>
+<rect x="0" y="0" width="1120" height="636" fill="#f8f4ed" rx="8" stroke="none"/>
+<rect x="0" y="0" width="1120" height="153" fill="#383451" rx="8" stroke="none"/>
+<rect x="0" y="147" width="1120" height="6" fill="#383451" rx="0" stroke="none"/>
+<rect x="32" y="26" width="28" height="3" fill="#f3b895" rx="0" stroke="none"/>
+<text x="71" y="33" fill="#f4cbad" font-size="17" font-weight="650" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">题研工坊 / 印后勘误</text>
+<text x="32" y="91" fill="#fffaf4" font-size="44" font-weight="700" font-family="&#x27;Songti SC&#x27;,&#x27;Noto Serif CJK SC&#x27;,serif">同一份卷，两班拿到不同版本</text>
+<text x="34" y="126" fill="#e9e8f0" font-size="19" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">从纸面印发号回到原卷，用校订稿检查每一班的影响</text>
+<rect x="32" y="180" width="4" height="22" fill="#625582" rx="2" stroke="none"/>
+<text x="46" y="197" fill="#625582" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">哪个班拿到哪版</text>
+<rect x="32" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="215" width="250" height="3" fill="#625582" rx="0" stroke="none"/>
+<text x="45" y="248" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">八年级一班</text>
+<text x="45" y="278" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">当时印发 V1</text>
+<text x="45" y="302" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">单独保存 JF 编号</text>
+<rect x="301" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="215" width="250" height="3" fill="#625582" rx="0" stroke="none"/>
+<text x="314" y="248" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">八年级二班</text>
+<text x="314" y="278" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">校订后印发 V2</text>
+<text x="314" y="302" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">拥有独立的 JF 编号</text>
+<rect x="570" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="215" width="250" height="3" fill="#625582" rx="0" stroke="none"/>
+<text x="583" y="248" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">又发现一道错误</text>
+<text x="583" y="278" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">老师修订保存 V3</text>
+<text x="583" y="302" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">选题干、答案或评分依据</text>
+<rect x="839" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="215" width="250" height="3" fill="#625582" rx="0" stroke="none"/>
+<text x="852" y="248" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">逐班对照</text>
+<text x="852" y="278" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">两班各用自己的原版</text>
+<text x="852" y="302" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">查看学生和教师受影响项</text>
+<rect x="32" y="356" width="4" height="22" fill="#a95a3c" rx="2" stroke="none"/>
+<text x="46" y="373" fill="#a95a3c" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">按实际影响生成材料</text>
+<rect x="32" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="391" width="250" height="3" fill="#a95a3c" rx="0" stroke="none"/>
+<text x="45" y="424" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">题面变化</text>
+<text x="45" y="454" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">学生收到需更新的题面</text>
+<text x="45" y="478" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">教师可另取留存单</text>
+<rect x="301" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="391" width="250" height="3" fill="#a95a3c" rx="0" stroke="none"/>
+<text x="314" y="424" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">只改答案或给分</text>
+<text x="314" y="454" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">仅生成教师留存单</text>
+<text x="314" y="478" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">学生沿用手中的题面</text>
+<rect x="570" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="391" width="250" height="3" fill="#a95a3c" rx="0" stroke="none"/>
+<text x="583" y="424" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">转交登记</text>
+<text x="583" y="454" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">先签发材料</text>
+<text x="583" y="478" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">完成线下转交后登记</text>
+<rect x="839" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="391" width="250" height="3" fill="#a95a3c" rx="0" stroke="none"/>
+<text x="852" y="424" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">后续重修</text>
+<text x="852" y="454" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">可追溯历次勘误</text>
+<text x="852" y="478" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">原卷继续按号下载</text>
+<rect x="32" y="528" width="1056" height="80" fill="#fffdf9" rx="5" stroke="none"/>
+<rect x="32" y="528" width="4" height="80" fill="#a95a3c" rx="2" stroke="none"/>
+<text x="47" y="560" fill="#a95a3c" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">课堂复盘</text>
+<text x="243" y="558" fill="#383451" font-size="17" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">校订后的卷本与原印发副本均可回看。</text>
+<text x="243" y="584" fill="#383451" font-size="17" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">教师可以核查每份勘误的版本、班级及实际转交状态。</text>
+</svg>

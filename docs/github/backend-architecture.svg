@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="812" viewBox="0 0 1120 812" role="img" aria-labelledby="title desc">
+<title id="title">从教材证据到可追溯卷本</title><desc id="desc">教师工作台、考试入口、命题模块与 SQLite 各自负责的工作</desc>
+<rect x="0" y="0" width="1120" height="812" fill="#f8f4ed" rx="8" stroke="none"/>
+<rect x="0" y="0" width="1120" height="153" fill="#383451" rx="8" stroke="none"/>
+<rect x="0" y="147" width="1120" height="6" fill="#383451" rx="0" stroke="none"/>
+<rect x="32" y="26" width="28" height="3" fill="#f3b895" rx="0" stroke="none"/>
+<text x="71" y="33" fill="#f4cbad" font-size="17" font-weight="650" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">题研工坊 / 后端架构</text>
+<text x="32" y="91" fill="#fffaf4" font-size="44" font-weight="700" font-family="&#x27;Songti SC&#x27;,&#x27;Noto Serif CJK SC&#x27;,serif">从教材证据到可追溯卷本</text>
+<text x="34" y="126" fill="#e9e8f0" font-size="19" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">教师工作台、考试入口、命题模块与 SQLite 各自负责的工作</text>
+<rect x="32" y="180" width="4" height="22" fill="#625582" rx="2" stroke="none"/>
+<text x="46" y="197" fill="#625582" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">第一个入口 · 教师与考生</text>
+<rect x="32" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="215" width="250" height="3" fill="#625582" rx="0" stroke="none"/>
+<text x="45" y="248" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">教师工作台</text>
+<text x="45" y="278" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">main.py</text>
+<text x="45" y="302" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">选卷、命题、审校与批阅</text>
+<rect x="301" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="215" width="250" height="3" fill="#625582" rx="0" stroke="none"/>
+<text x="314" y="248" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">独立考生入口</text>
+<text x="314" y="278" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">learner_gateway.py</text>
+<text x="314" y="302" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">邀请、作答、提交</text>
+<rect x="570" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="215" width="250" height="3" fill="#625582" rx="0" stroke="none"/>
+<text x="583" y="248" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">本地命题</text>
+<text x="583" y="278" fill="#383451" font-size="15" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">engine.py · curriculum.py</text>
+<text x="583" y="302" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">教材和分科两条路径</text>
+<rect x="839" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="215" width="250" height="3" fill="#625582" rx="0" stroke="none"/>
+<text x="852" y="248" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">可选接入</text>
+<text x="852" y="278" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">Nexent MCP</text>
+<text x="852" y="302" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">可按需接入外部生成模型</text>
+<rect x="32" y="356" width="4" height="22" fill="#a95a3c" rx="2" stroke="none"/>
+<text x="46" y="373" fill="#a95a3c" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">教材、试卷和场次</text>
+<rect x="32" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="391" width="250" height="3" fill="#a95a3c" rx="0" stroke="none"/>
+<text x="45" y="424" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">教材证据</text>
+<text x="45" y="454" fill="#383451" font-size="14" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">materials.py · evidence.py</text>
+<text x="45" y="478" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">原文、章节及出处</text>
+<rect x="301" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="391" width="250" height="3" fill="#a95a3c" rx="0" stroke="none"/>
+<text x="314" y="424" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">组卷和版本</text>
+<text x="314" y="454" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">assessments.py</text>
+<text x="314" y="478" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">school_papers.py</text>
+<rect x="570" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="391" width="250" height="3" fill="#a95a3c" rx="0" stroke="none"/>
+<text x="583" y="424" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">印发与勘误</text>
+<text x="583" y="454" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">school_issues.py</text>
+<text x="583" y="478" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">school_proofs.py</text>
+<rect x="839" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="391" width="250" height="3" fill="#a95a3c" rx="0" stroke="none"/>
+<text x="852" y="424" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">课堂测评</text>
+<text x="852" y="454" fill="#383451" font-size="13" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">exam_sessions.py / quality.py</text>
+<text x="852" y="478" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">作答、阅卷与统计</text>
+<rect x="32" y="532" width="4" height="22" fill="#685680" rx="2" stroke="none"/>
+<text x="46" y="549" fill="#685680" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">业务账本与导出</text>
+<rect x="32" y="567" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="567" width="250" height="3" fill="#685680" rx="0" stroke="none"/>
+<text x="45" y="600" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">SQLite</text>
+<text x="45" y="630" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">store.py</text>
+<text x="45" y="654" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">草稿、题库和蓝图</text>
+<rect x="301" y="567" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="567" width="250" height="3" fill="#685680" rx="0" stroke="none"/>
+<text x="314" y="600" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">卷本与出处</text>
+<text x="314" y="630" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">保存题目或试卷版本</text>
+<text x="314" y="654" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">便于检索、复核与重印</text>
+<rect x="570" y="567" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="567" width="250" height="3" fill="#685680" rx="0" stroke="none"/>
+<text x="583" y="600" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">印发原件</text>
+<text x="583" y="630" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">按班留存两份 Word</text>
+<text x="583" y="654" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">后续勘误关联原印发号</text>
+<rect x="839" y="567" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="567" width="250" height="3" fill="#685680" rx="0" stroke="none"/>
+<text x="852" y="600" fill="#383451" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">课堂记录</text>
+<text x="852" y="630" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">批阅、计分及统计依据</text>
+<text x="852" y="654" fill="#383451" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">经相应入口查看和导出</text>
+<rect x="32" y="704" width="1056" height="80" fill="#fffdf9" rx="5" stroke="none"/>
+<rect x="32" y="704" width="4" height="80" fill="#a95a3c" rx="2" stroke="none"/>
+<text x="47" y="736" fill="#a95a3c" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">现场评审</text>
+<text x="243" y="734" fill="#383451" font-size="17" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">隔离试用工作库按需核验固定样卷、Word 对应关系和人工观察。</text>
+<text x="243" y="760" fill="#383451" font-size="17" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">打印或导出评审意见，以便核对本轮决定时的依据。</text>
+</svg>

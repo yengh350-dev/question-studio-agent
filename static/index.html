@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f5f2eb">
+  <title>题研工坊 · 智能出题</title>
+  <link rel="stylesheet" href="/static/studio.css">
+  <link rel="stylesheet" href="/static/assessment.css">
+  <link rel="stylesheet" href="/static/optimizer.css">
+  <link rel="stylesheet" href="/static/parallel.css">
+  <link rel="stylesheet" href="/static/practice.css">
+  <link rel="stylesheet" href="/static/exams.css">
+  <link rel="stylesheet" href="/static/quality.css">
+  <link rel="stylesheet" href="/static/rescore.css">
+  <link rel="stylesheet" href="/static/evidence.css">
+  <link rel="stylesheet" href="/static/revisions.css">
+  <script src="/static/optimizer.js" defer></script>
+  <script src="/static/parallel.js" defer></script>
+  <script src="/static/assessment.js" defer></script>
+  <script src="/static/practice.js" defer></script>
+  <script src="/static/exams.js" defer></script>
+  <script src="/static/quality.js" defer></script>
+  <script src="/static/rescore.js" defer></script>
+  <script src="/static/evidence.js" defer></script>
+  <script src="/static/revisions.js" defer></script>
+  <link rel="stylesheet" href="/static/study-path.css">
+  <link rel="stylesheet" href="/static/school.css">
+  <link rel="stylesheet" href="/static/editorial-sheet.css">
+  <link rel="stylesheet" href="/static/paper-cover.css">
+  <script src="/static/school-revision.js" defer></script>
+  <link rel="stylesheet" href="/static/school-proofs.css">
+  <script src="/static/school-proofs.js" defer></script>
+  <script src="/static/school-issues.js" defer></script>
+  <script src="/static/school.js" defer></script>
+  <script src="/static/studio.js" defer></script>
+  <link rel="stylesheet" href="/static/feature-finder.css">
+  <script type="module" src="/static/feature-finder.js"></script>
+</head>
+<body data-start-view="home">
+  <a class="skip" href="#main">跳到工作区</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="主导航">
+      <a class="brand" href="#home">
+        <span class="mark" aria-hidden="true"><svg viewBox="0 0 28 28"><rect x="4" y="4" width="8" height="8" rx="1"/><rect x="16" y="4" width="8" height="8" rx="1"/><rect x="4" y="16" width="8" height="8" rx="1"/><path d="m17 20 2.5 2.5L25 17"/></svg></span>
+        <span>题研工坊<small>QUESTION STUDIO</small></span>
+      </a>
+      <nav aria-label="主要任务">
+        <button data-view="home" aria-current="page"><svg viewBox="0 0 24 24"><path d="M13 5H5v14h14v-8M12 12l1-4 6-6 3 3-6 6-4 1ZM16 5l3 3"/></svg>出题工作台</button>
+        <button data-view="bank"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg>审校与题库 <span id="review-count" class="nav-count"></span></button>
+        <button data-view="assessments"><svg viewBox="0 0 24 24"><path d="M13 3H6v18h12V8l-5-5Z"/><path d="M13 3v5h5M9 11h6m-6 4h6m-6 3h4"/></svg>试卷与课堂</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="online-dot"></span><div>本地工作区<small>审校与题库保存在此设备</small></div></div>
+    </aside>
+    <main id="main">
+      <header class="topbar">
+        <div id="crumb" role="navigation" aria-label="当前位置">出题工作台</div>
+        <button class="feature-trigger" type="button" aria-label="查找功能" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.2"/><path d="m15.2 15.2 4.7 4.7"/></svg><span class="finder-caption">查找功能</span><kbd aria-hidden="true"></kbd></button>
+
+      </header>
+      <div class="content">
+        <section id="view-home" class="view">
+          <header class="exam-desk">
+            <div class="exam-desk-scene" aria-hidden="true"><img src="/static/assets/material-revision.webp" alt="" width="900" height="600" fetchpriority="high"></div>
+            <div class="binding-sheet">
+              <h1>中小学<span>分科命题</span></h1>
+              <p class="exam-desk-purpose">按年级与学科，编制课堂练习和模拟试卷。</p>
+              <nav class="school-bands cover-bands" aria-label="选择学段">
+                <a data-stage="primary" href="#school?stage=primary"><strong>小学</strong><span>一至六年级</span></a>
+                <a data-stage="middle" href="#school?stage=middle"><strong>初中</strong><span>七至九年级</span></a>
+                <a data-stage="high" href="#school?stage=high"><strong>高中</strong><span>高一至高三</span></a>
+              </nav>
+            </div>
+          </header>
+          <div class="paper-shelf"><details><summary>按纸面印发号找卷</summary>
+            <form class="issue-lookup" id="home-issue-lookup"><label>印发号<input name="code" maxlength="40" required placeholder="JF-…" autocomplete="off" spellcheck="false"></label><button class="button quiet">找回印发文件</button></form><div class="issue-result" role="status"></div>
+            </details><a class="archive-tab" href="#school?archive=all">已生成的学科卷 <span aria-hidden="true">→</span></a></div>
+          <section class="school-textbooks"><div class="home-books-title"><h2>按自己的教材出题</h2><p>使用已有章节和教材原文生成可审校的题目。</p></div><div id="home-book" aria-live="polite">正在读取教材…</div><div id="home-library" class="home-library"></div></section>
+        </section>
+        <section id="view-sheet" class="view" hidden><div id="teaching-sheet"></div></section>
+        <section id="view-school" class="view" hidden><div id="school-workspace"></div></section>
+        <section id="view-material" class="view" hidden><div id="book-folder"></div></section>
+        <section id="view-chapter" class="view" hidden><div id="chapter-folder"></div></section>
+        <section id="view-compose" class="view" hidden>
+          <header class="study-page-heading"><h1>按教材出题</h1><div id="compose-context"></div></header>
+          <div id="builder" class="builder">
+            <details id="compose-scope" class="work-panel"><summary>调整出题范围</summary>
+              <div class="heading-row"><div><h2>选择教材范围</h2><p>只使用已勾选的章节生成试题。</p></div></div>
+              <label class="field">教材资料<select id="material-picker"></select></label>
+              <div id="chapter-list" class="chapter-list" aria-live="polite"></div>
+            </details>
+            <form id="plan-form" class="work-panel plan">
+              <div class="heading-row"><div><h2>命题底稿</h2><p>修改总题量会重算分配。点下方的题组可以单独调整。</p></div></div>
+              <div class="top-fields"><label class="field">总题量<input id="question-count" type="number" min="1" max="50" value="8" required></label><label class="field">生成方式<select id="mode"><option value="local">本地 · 原文出题</option><option id="model-option" value="model" disabled>模型 · 未配置</option></select></label></div>
+              <section class="draft-allocation" aria-labelledby="draft-allocation-title"><h3 id="draft-allocation-title">卷面题组</h3><div id="draft-allocation"></div></section>
+              <details id="compose-options" class="advanced"><summary>题型、难度与原文策略</summary><label class="field evidence-policy" id="evidence-policy-field" hidden>本地证据策略<select id="evidence-policy"><option value="balanced">先推导，证据不足时保留原文题</option><option value="strict">只生成可推导题</option></select></label>
+              <p id="evidence-pinned" class="evidence-pinned" hidden></p>
+              <fieldset><legend>题型</legend><div id="type-quotas" class="quota-grid"></div></fieldset>
+              <fieldset><legend>难度</legend><div id="level-quotas" class="quota-grid levels"></div></fieldset>
+              <details class="advanced"><summary>自定义知识点题量 <span>可选</span></summary><div id="point-quotas"></div></details>
+              </details><div id="plan-info" class="plan-info" aria-live="polite"></div>
+              <button id="generate-button" class="button primary" type="submit">生成试卷并保存草稿 <span aria-hidden="true">→</span></button>
+            </form>
+          </div>
+        </section>
+        <section id="view-materials" class="view" hidden>
+          <div class="section-heading"><div><h1>教材书架</h1><p>查看章节和原文定位，选择要用于出题的资料。</p></div><div class="revision-material-actions">
+            <button type="button" class="button primary" data-action="upload">导入资料</button></div></div>
+          <div id="material-shelf" class="shelf"></div>
+
+        </section>
+        <section id="view-evidence" class="view" hidden>
+          <header class="evidence-mast">
+            <div class="evidence-mast-copy">
+              <h1>教材证据台</h1><p>定位原文里可出题的边界、条件、定义和步骤。</p></div>
+            <div class="evidence-mast-art" aria-hidden="true"></div>
+          </header>
+          <div id="evidence-workspace" aria-label="教材证据工作区"></div>
+        </section>
+        <section id="view-revisions" class="view" hidden>
+          <header class="revision-mast">
+            <div><h1>教材换版与题库影响</h1>
+              <p>并排核对旧题的版本、新版原文与原卷使用记录。</p></div>
+            <figure aria-hidden="true"></figure>
+          </header>
+          <div id="revision-workspace" aria-label="教材换版工作区"></div>
+        </section>
+        <section id="view-bank" class="view" hidden>
+          <div class="section-heading"><div><h1 id="bank-heading">审校与题库</h1><p id="bank-context">核对题目与原文，通过审校后可入库导出。</p></div><a class="button quiet" id="return-to-sheet" hidden>查看本批卷面</a></div>
+          <div class="bank-tabs" id="bank-status" aria-label="题目状态"></div>
+          <div class="filters">
+            <label class="search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" id="search" placeholder="搜索题干或知识点" aria-label="搜索题干或知识点"></label>
+            <select id="kind-filter" aria-label="题型"></select><select id="level-filter" aria-label="难度"></select>
+          </div>
+          <div class="export-bar" id="export-bar" hidden>
+            <strong id="selection-count">已选 0 题</strong>
+            <label><input type="checkbox" id="include-answers" checked> 包含答案与解析</label>
+            <button class="button quiet" data-export="xlsx">Excel</button><button class="button quiet" data-export="docx">Word</button><button class="button quiet" data-export="md">Markdown</button>
+          </div>
+          <div class="bank-layout">
+            <div class="question-list" id="question-list"></div>
+            <section class="work-panel question-detail" id="question-detail" aria-label="题目审校" tabindex="-1"></section>
+          </div>
+        </section>
+        <section id="view-assessments" class="view" hidden>
+          <header class="assessment-mast">
+            <div><h1>试卷与课堂</h1><p>设定知识范围、题型和分值，由已审校题库填充题组。</p></div>
+            <div class="assessment-mast-actions"><button type="button" class="button contrast" data-assess="new">新建蓝图</button></div>
+          </header>
+          <details class="study-tools"><summary>课堂活动</summary><div><button class="button quiet" type="button" data-view="practice">作答与讲评</button><button class="button quiet" type="button" data-view="exams">考试场次</button></div></details>
+          <div class="assessment-layout">
+            <aside class="assessment-shelf" aria-label="组卷档案">
+              <div class="assessment-shelf-title"><h2>蓝图</h2><span id="blueprint-count"></span></div>
+              <div id="blueprint-shelf" class="assessment-list"></div>
+              <div class="assessment-shelf-title papers-title"><h2>试卷档案</h2><span id="paper-count"></span></div>
+              <div id="paper-shelf" class="assessment-list"></div>
+            </aside>
+            <div id="assessment-workspace" class="assessment-workspace"><p class="empty">正在准备组卷工作区…</p></div>
+          </div>
+        </section>
+        <section id="view-parallel" class="view" hidden>
+          <header class="parallel-mast">
+            <div><button class="parallel-back" type="button" data-view="assessments">← 试卷与课堂</button>
+             <h1>平行卷实验室</h1><p>一套配额，两份卷档。共同选题，核对卷间差异。</p></div>
+            <figure aria-hidden="true"></figure>
+          </header>
+          <div id="parallel-workspace" aria-label="平行卷工作区"></div>
+        </section>
+        <section id="view-practice" class="view" hidden>
+          <header class="practice-heading">
+            <div><h1>作答与讲评</h1><p>发起练习、批阅简答，回看每道题的作答。</p></div>
+            <div class="practice-actions"><button type="button" data-view="exams" class="button primary">考试场次</button><button type="button" data-view="assessments" class="button quiet">返回卷档 <span aria-hidden="true">↗</span></button></div>
+          </header>
+          <div id="practice-workspace"><p class="empty">正在读取卷档…</p></div>
+        </section>
+        <section id="view-exams" class="view" hidden>
+          <header class="exam-heading">
+            <div><h1>考试场次</h1><p>固定卷档，排定开考与关场时间，为一班考生分发独立作答入口。</p></div>
+
+          </header>
+          <div id="exam-workspace"><p class="empty">正在读取场次档案…</p></div>
+        </section>
+        <section id="view-diagnostics" class="view" hidden>
+          <header class="quality-heading">
+            <div><h1>测验质量诊断</h1><p>从已交卷的答题结果追查题目表现、评分口径与教材依据。</p></div>
+            <button type="button" data-view="exams" class="button quiet">返回考试场次 <span aria-hidden="true">↗</span></button>
+          </header>
+          <div id="quality-workspace"><p class="empty">正在读取已关场的测验…</p></div>
+        </section>
+        <section id="view-rescoring" class="view" hidden>
+          <header class="rescore-heading">
+            <div><h1>答案键复核</h1><p>对照冻结试题，试算备选答案带来的分差，记录教师决定。</p></div>
+          </header>
+          <div id="rescore-workspace"><p class="empty">正在读取复核场次…</p></div>
+        </section>
+        <footer>上传教材前请确认使用权限。模拟试题和活动单供教师审阅后使用。　<a class="pilot-entry" href="/static/pilot.html">试用验收</a></footer>
+      </div>
+    </main>
+  </div>
+  <input type="file" id="upload" accept=".pdf,.docx,.md,.txt" hidden>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
